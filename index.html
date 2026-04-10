@@ -424,6 +424,70 @@
             color: rgba(255, 255, 255, 0.85);
         }
 
+        /* ========== TECHNEFINANCE LAB ========== */
+        #lab {
+            background-color: var(--light-bg);
+        }
+
+        .lab-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .lab-cta {
+            margin-top: 2rem;
+            display: inline-block;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border: 1px solid var(--border-light);
+            border-radius: 0.375rem;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 8px 24px rgba(184, 148, 95, 0.15);
+            transform: translateY(-4px);
+        }
+
+        .project-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+        }
+
+        .project-description {
+            font-size: 0.95rem;
+            color: var(--slate);
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .project-link {
+            color: var(--gold);
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .project-link:hover {
+            color: #9A7D52;
+        }
+
         /* ========== CONTACT SECTION ========== */
         #contact {
             background-color: var(--white);
@@ -606,6 +670,7 @@
                 <ul>
                     <li><a href="#agentic">Expertise</a></li>
                     <li><a href="#services">Services</a></li>
+                    <li><a href="#lab">Lab</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
@@ -716,6 +781,30 @@
                         <div class="metric-value">99.9%+</div>
                         <div class="metric-label">System Availability</div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TECHNEFINANCE LAB ========== -->
+    <section id="lab">
+        <div class="container">
+            <div class="section-header">
+                <h2>TechneFinance Lab</h2>
+            </div>
+            <div class="lab-content fade-in">
+                <p>Explore our open-source MCP implementations and research on Agentic workflows for financial services. We publish reference architectures, security patterns, and real-world case studies to advance the entire industry.</p>
+
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="project-title">MCP Financial Bridge</div>
+                        <div class="project-description">A secure, read-only MCP server for institutional portfolio data — demonstrating zero-trust AI integration with legacy OMS/PMS systems.</div>
+                        <a href="https://github.com/technefinance/technefinance-mcp-bridge" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
+                    </div>
+                </div>
+
+                <div class="lab-cta">
+                    <a href="https://github.com/technefinance" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Explore GitHub</a>
                 </div>
             </div>
         </div>
